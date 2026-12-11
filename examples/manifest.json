@@ -1,0 +1,7 @@
+{
+  "entrypoint": "calculate-vat",
+  "parameters": [
+    {"name": "netAmount", "direction": "in", "picture": "9(10)V99", "usage": "DISPLAY"},
+    {"name": "vatAmount", "direction": "out", "picture": "9(10)V99", "usage": "DISPLAY"}
+  ]
+}
