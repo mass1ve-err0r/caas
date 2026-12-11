@@ -111,8 +111,10 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
        implied, including by correspondence, by payment, or by the
        Licensor's failure to enforce this License.
 
-   (b) Commercial Use in India. You may not
-   make Commercial Use of the Work or any Derivative Work:
+   (b) Use in India. You may not use, reproduce, modify, distribute, or
+   otherwise exercise any right under this License in relation to the
+   Work or any Derivative Work, for any purpose, whether commercial or
+   non-commercial:
 
        (i)  if You, or any Legal Entity of which You are a part, are
             resident in, incorporated in, or have a principal place of
