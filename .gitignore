@@ -1,0 +1,24 @@
+# --------------------------------------------------
+# Minimal .gitignore because gitignore.io got trashy
+# --------------------------------------------------
+
+
+### macOS, my beloved...
+.DS_Store
+
+### intelliJ platforms trash
+.idea/
+
+### CMake (via CLion)
+cmake*/
+
+### Internals / Non-public material
+examples/*
+!examples/calculate_vat.cob
+!examples/input.json
+!examples/manifest.json
+!examples/build_calculate_vat.sh
+http/
+scripts/
+tests/
+CMakeLists.txt
