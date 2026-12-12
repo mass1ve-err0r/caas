@@ -6,7 +6,7 @@ CAAS is a lightweight, self-hosted runtime for exposing native COBOL programs as
 
 > [!NOTE]
 > This is the backend only.<br>
-> The frontend / management UI can be found [HERE](https://github.com/mass1ve-err0r/caas-ui)
+> The frontend / management UI can be found [HERE](https://github.com/mass1ve-err0r/caas-frontend)
 
 
 ## Features
